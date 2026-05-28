@@ -1,0 +1,285 @@
+/* ========================================= */
+/* IMPORTACIÓN DE FUENTES PERSONALIZADAS */
+/* ========================================= */
+
+/* Fuente Anton */
+@font-face{
+
+    /* Nombre que tendrá la fuente dentro del CSS */
+    font-family: Anton;
+
+    /* Ruta donde se encuentra el archivo de la fuente */
+    src: url(./font/Anton/Anton-Regular.ttf);
+
+}
+
+/* Fuente Cinzel */
+@font-face{
+
+    /* Fuente utilizada principalmente para títulos */
+    font-family: Cinzel;
+
+    /* Archivo de la fuente */
+    src: url(./font/Cinzel/Cinzel-VariableFont_wght.ttf);
+
+}
+
+/* Fuente Sans */
+@font-face{
+
+    /* Fuente utilizada para párrafos y listas */
+    font-family: Sans;
+
+    /* Ruta del archivo */
+    src: url(./font/Sans/SmoochSans-VariableFont_wght.ttf);
+
+}
+
+/* Fuente Roboto */
+@font-face{
+
+    /* Fuente adicional disponible para utilizar */
+    font-family: Roboto;
+
+    /* Archivo de la fuente */
+    src: url(./font/Roboto/Roboto-VariableFont_wdth\,wght.ttf);
+
+}
+
+/* ========================================= */
+/* CONFIGURACIÓN GENERAL DEL BODY */
+/* ========================================= */
+
+body{
+
+    /* Color de fondo de toda la página */
+    background-color: rgba(255, 248, 220, 0.767);
+
+}
+
+/* ========================================= */
+/* ENCABEZADO PRINCIPAL */
+/* ========================================= */
+
+.Encabezado{
+
+    /* Permite acomodar elementos horizontalmente */
+    display: flex;
+
+    /* Espacio entre cada elemento */
+    gap: 95px;
+
+    /* Espaciado interno arriba y abajo */
+    padding: 10px 0;
+
+    /* Elimina los puntos de la lista */
+    list-style-type: none;
+
+    /* Espacio externo alrededor del encabezado */
+    margin: 40px;
+
+}
+
+/* ========================================= */
+/* SECCIÓN PERFIL */
+/* ========================================= */
+
+/* Estilo para el título de la sección perfil */
+.perfil h2{
+
+    /* Centra el texto */
+    text-align: center;
+
+    /* Color de fondo */
+    background: rgb(84, 16, 16);
+
+    /* Color de letra */
+    color: beige;
+
+    /* Fuente personalizada */
+    font-family: Cinzel;
+
+    /* Convierte el texto a mayúsculas */
+    text-transform: uppercase;
+
+    /* Espacio interno */
+    padding: 5px;
+
+    /* Espacio externo */
+    margin: 10px;
+
+}
+
+/* Estilo del párrafo de perfil */
+.perfil p{
+
+    /* Tamaño de letra */
+    font-size: 20px;
+
+    /* Fuente utilizada */
+    font-family: Sans;
+
+    /* Texto en negritas */
+    font-weight: bold;
+
+    /* Margen exterior */
+    margin: 35px;
+
+}
+
+/* ========================================= */
+/* SECCIÓN DE ESTUDIOS */
+/* ========================================= */
+
+/* Estilo del título */
+.estudios h2{
+
+    text-align: center;
+
+    background: rgb(84, 16, 16);
+
+    color: beige;
+
+    font-family: Cinzel;
+
+    text-transform: uppercase;
+
+    padding: 5px;
+
+    margin: 10px;
+
+}
+
+/* Lista de estudios */
+.estudios ul{
+
+    /* Organiza los elementos horizontalmente */
+    display: flex;
+
+    /* Quita viñetas */
+    list-style: none;
+
+    /* Espacio entre elementos */
+    gap: 150px;
+
+}
+
+/* Texto de cada estudio */
+.estudios li{
+
+    font-size: 20px;
+
+    font-family: Sans;
+
+    font-weight: bold;
+
+    margin: 35px;
+
+}
+
+/* ========================================= */
+/* SECCIÓN DE PROYECTOS */
+/* ========================================= */
+
+/* Título de proyectos */
+.proyectos h2{
+
+    text-align: center;
+
+    background: rgb(84, 16, 16);
+
+    color: beige;
+
+    font-family: Cinzel;
+
+    text-transform: uppercase;
+
+    padding: 5px;
+
+    margin: 10px;
+
+}
+
+/* Texto de los proyectos */
+.proyectos li{
+
+    font-size: 20px;
+
+    font-family: Sans;
+
+    font-weight: bold;
+
+    margin: 35px;
+
+}
+
+/* ========================================= */
+/* SECCIÓN DE SKILLS */
+/* ========================================= */
+
+/* Contenedor principal */
+.skills{
+
+    /* Organiza las secciones horizontalmente */
+    display: flex;
+
+    /* Espacio entre columnas */
+    gap: 180px;
+
+    /* Quita las viñetas */
+    list-style: none;
+
+}
+
+/* Estilo de títulos */
+.skills h2{
+
+    text-align: center;
+
+    background: rgb(84, 16, 16);
+
+    color: beige;
+
+    font-family: Cinzel;
+
+    text-transform: uppercase;
+
+    padding: 5px;
+
+    margin: 10px;
+
+    /* Margen desactivado */
+    /* margin-left: 180px; */
+
+}
+
+/* Texto de habilidades y conocimientos */
+.skills li {
+
+    font-size: 20px;
+
+    font-family: Sans;
+
+    font-weight: bold;
+
+}
+
+/* Posiciona la columna de habilidades */
+.habilidades{
+
+    /* Desplaza el contenido hacia la derecha */
+    margin-left: 180px;
+
+}
+
+/* ========================================= */
+/* EFECTO HOVER */
+/* ========================================= */
+
+/* Efecto cuando el mouse pasa sobre los títulos */
+h2:hover{
+
+    /* Hace crecer ligeramente el elemento */
+    transform: scale(1.1);
+
+}
